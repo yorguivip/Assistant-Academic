@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Perfil.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a href="Materias.html"><i class="fa-solid fa-book"></i> Materias</a>
+            <a href="Tareas.html"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a href="Cronograma.html"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content">
+
+        <!-- Header -->
+        <header class="top-bar">
+            <h1>Perfil</h1>
+            <a href="Configuracion.html"><i class="fa-solid fa-gear"></i></a>
+        </header>
+
+        <!-- Tarjeta perfil -->
+        <section class="profile-card">
+            <div class="profile-header">
+                <div class="avatar">
+                    <img src="avatar.png" alt="Avatar">
+                    <i class="fa-solid fa-camera"></i>
+                </div>
+
+                <div class="profile-info">
+                    <h3>Andrey Vinasco</h3>
+                    <p>vinascoandrey@gmail.com</p>
+                    <span class="badge">Estudiante</span>
+                </div>
+            </div>
+
+            <!-- Información editable -->
+            <div class="profile-section">
+                <h4>Información del perfil</h4>
+
+                <div class="form-group">
+                    <label>Nombre completo</label>
+                    <div class="input-edit">
+                        <input type="text" value="Andrey Vinasco">
+                        <i class="fa-solid fa-pen"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Correo electrónico</label>
+                    <div class="input-edit">
+                        <input type="email" value="vinascoandrey@gmail.com">
+                        <i class="fa-solid fa-pen"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Información académica y seguridad -->
+            <div class="profile-bottom">
+
+                <div class="academic-info">
+                    <h4>Información académica</h4> <br>
+                    <p><strong>Carrera:</strong> Ingeniería de software</p> <br>
+                    <p><strong>Semestre actual:</strong> 6° semestre</p> <br> 
+                    <p><strong>Nivel educativo:</strong></p>
+                <div class="color-select">
+                    <select>
+                        <option>Primaria</option>
+                        <option>Secundaria</option>
+                        <option>Universidad</option>
+                    </select>
+                </div>
+                </div>
+
+                <div class="security">
+                    <h4>Seguridad</h4> <br>
+                    <button class="btn-blue">Cambiar contraseña</button>
+                    <button class="btn-red">Cerrar sesión</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="Perfil.js"></script>
+</body>
+</html>

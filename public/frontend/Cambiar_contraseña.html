@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cambiar contraseña</title>
+    <link rel="stylesheet" href="Cambiar_contraseña.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <!-- Logo -->
+        <img src="Logo.png" alt="Logo" class="logo">
+
+        <h1>Cambiar la contraseña</h1>
+
+        <form id="passwordForm">
+
+            <!-- Contraseña actual -->
+            <label>Ingresa tu contraseña actual</label>
+            <div class="input-group">
+                <input type="password" id="currentPassword" required>
+                <i class="fa-solid fa-eye toggle-password"></i>
+            </div>
+
+            <!-- Nueva contraseña -->
+            <label>Ingresa tu nueva contraseña</label>
+            <small>Mínimo 8 caracteres, una mayúscula y un carácter especial</small>
+            <div class="input-group">
+                <input type="password" id="newPassword" required>
+                <i class="fa-solid fa-eye toggle-password"></i>
+            </div>
+
+            <!-- Confirmar contraseña -->
+            <label>Confirma la contraseña</label>
+            <div class="input-group">
+                <input type="password" id="confirmPassword" required>
+                <i class="fa-solid fa-eye toggle-password"></i>
+            </div>
+
+            <p class="security-note">
+                <i class="fa-solid fa-lock"></i>
+                Por tu seguridad, no compartas<br> tu contraseña con nadie
+            </p>
+
+            <!-- Botones -->
+            <div class="buttons">
+                <button type="button" class="btn-cancel">Cancelar</button>
+                <button type="submit" class="btn-confirm">Confirmar</button>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+
+<script src="Cambiar_contraseña.js"></script>
+</body>
+</html>

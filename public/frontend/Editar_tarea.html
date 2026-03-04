@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar tarea</title>
+    <link rel="stylesheet" href="Editar_tarea.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a href="Materias.html"><i class="fa-solid fa-book"></i> Materias</a>
+            <a class="active"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a href="Cronograma.html"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+
+        <div class="logout">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <span>Cerrar sesión</span>
+</div>
+    </aside>
+
+    <main class="content">
+        <header class="top-bar">
+            <div>
+                <h1>Editar tarea</h1>
+            </div>
+
+            <div class="top-icons">
+                <a href=""><i class="fa-solid fa-user-circle"></i></a>
+                <a href=""><i class="fa-solid fa-gear"></i></a>
+            </div>
+        </header>
+
+        <div class="form-card">
+            <form id="taskForm">
+
+                <label>Nombre</label>
+                <input type="text" id="titulo" required>
+
+                <label>Descripción</label>
+                <textarea id="descripcion" required></textarea>
+
+                <div class="row">
+                    <div>
+                        <label>Materia asociada</label>
+                        <select id="materia"></select>
+                    </div>
+
+                    <div>
+                        <label>Fecha de entrega</label>
+                        <input type="date" id="fecha">
+                    </div>
+
+                    <div>
+                        <label>Estado</label>
+                        <select id="estado">
+                            <option value="Pendiente">Pendiente</option>
+                            <option value="Completada">Completada</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button type="button" class="cancelar">Cancelar</button>
+                    <button type="submit" class="guardar">Guardar</button>
+                </div>
+
+                <div id="successMessage" class="success-message">
+                    <p>✅ Tarea editada correctamente</p>
+                </div>
+
+            </form>
+        </div>
+    </main>
+</div>
+
+<script src="Editar_tarea.js"></script>
+</body>
+</html>

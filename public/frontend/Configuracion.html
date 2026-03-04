@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Configuración</title>
+    <link rel="stylesheet" href="Configuracion.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a href="Materias.html"><i class="fa-solid fa-book"></i> Materias</a>
+            <a href="Materias.html"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a href="Cronograma.html"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content">
+        <header class="top-bar">
+            <div>
+                <h1>Configuración</h1>
+                <h2>Configuración general</h2>
+            </div>
+
+            <div class="top-icons">
+                <a href="Perfil.html"><i class="fa-solid fa-user-circle"></i></a>
+            </div>
+        </header>
+        
+        <!-- Apariencia -->
+        <section class="card">
+            <h2>Apariencia</h2> 
+            <div class="options">
+                <label>
+                    <input type="radio" name="tema" checked> Claro
+                </label>
+                <label>
+                    <input type="radio" name="tema"> Oscuro
+                </label>
+            </div>
+        </section>
+        
+        <!-- Cuenta -->
+        <section class="card">
+            <h2>Cuenta</h2>
+            <p><strong>Correo electrónico</strong></p>
+            <p class="email">vinascoandrey300l@gmail.com</p> 
+            <a href="Forgot_password.html" class="link">Cambiar contraseña</a>
+        </section>
+
+        <!-- Idioma -->
+        <section class="card">
+            <h2>Idioma</h2>
+            <select>
+                <option selected>Español</option>
+                <option>Inglés</option>
+            </select>
+        </section>
+
+        <!-- Cerrar sesión -->
+        <button class="logout"><strong>Cerrar Sesión</strong> </button>
+
+        <footer>
+            Asistente Académico Personal - 2026
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="Configuracion.js"></script>
+</body>
+</html>

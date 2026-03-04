@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tareas</title>
+    <link rel="stylesheet" href="Tareas.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+        
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a href="Materias.html"><i class="fa-solid fa-book"></i> Materias</a>
+            <a class="active"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a href="Cronograma.html"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+
+        <div class="logout">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <span>Cerrar sesión</span>
+</div>
+    </aside>
+    
+    <!-- Contenido -->
+    <main class="content">
+        <header class="top-bar">
+            <div>
+                <h1>Tareas</h1>
+                <h2>Gestión de tareas por materia</h2>
+            </div>
+
+            <div class="top-actions">
+                <button class="add-btn">+ Agregar tarea</button>
+                <i id="btn-perfil" class="fas fa-user-circle"></i>
+                <i id="btn-configuracion" class="fas fa-gear"></i>
+            </div>
+        </header>
+
+        <section class="tasks-container">
+            <!-- Materias -->
+            <div class="subjects" id="listaMaterias">
+            </div>
+                <div class="tasks" id="listaTareas">
+                </div>
+</div>
+        </section>
+    </main>
+</div>
+
+<script src="Tareas.js"></script>
+</body>
+</html>

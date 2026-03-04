@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Materias</title>
+    <link rel="stylesheet" href="Materias.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a class="active"><i class="fa-solid fa-book"></i> Materias</a>
+            <a href="Tareas.html"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a href="Cronograma.html"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+        
+        <div class="logout">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <span>Cerrar sesión</span>
+</div>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content">
+        <header class="top-bar">
+            <div>
+                <h1>Materias</h1>
+                <h2>Gestión de materias</h2>
+            </div>
+
+            <div class="top-actions">
+                <button class="add-btn">+ Agregar materia</button>
+                <i id="btn-perfil" class="fas fa-user-circle"></i>
+                <i id="btn-configuracion" class="fas fa-gear"></i>
+            </div>
+        </header>
+        
+        <div class="table-card">
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Profesor</th>
+                <th>Opciones</th>
+            </tr>
+        </thead>
+
+        <!-- 🔥 IMPORTANTE -->
+        <tbody id="tablaMaterias">
+        </tbody>
+
+    </table>
+</div>
+    </main>
+</div>
+
+<script src="Materias.js"></script>
+</body>
+</html>
+

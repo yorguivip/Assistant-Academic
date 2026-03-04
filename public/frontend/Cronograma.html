@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cronograma</title>
+    <link rel="stylesheet" href="Cronograma.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a href="Materias.html"><i class="fa-solid fa-book"></i> Materias</a>
+            <a href="Tareas.html"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a class="active"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+
+        <div class="logout">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <span>Cerrar sesión</span>
+</div>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h1>Cronograma</h1>
+                <h2>Próximas tareas</h2>
+            </div>
+
+            <div class="top-actions">
+                <button class="add-btn">+ Agregar tarea</button>
+                <i id="btn-perfil" class="fas fa-user-circle"></i>
+                <i id="btn-configuracion" class="fas fa-gear"></i>
+            </div>
+        </header>
+
+        <!-- Lista de tareas -->
+        <section class="task-list" id="taskList">
+        </section>
+
+    </main>
+
+</div>
+
+<script src="Cronograma.js"></script>
+</body>
+</html>

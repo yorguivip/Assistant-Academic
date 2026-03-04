@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nueva Materia</title>
+    <link rel="stylesheet" href="Editar_materia.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="Logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="Dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+            <a class="active"><i class="fa-solid fa-book"></i> Materias</a>
+            <a href="Tareas.html"><i class="fa-solid fa-list-check"></i> Tareas</a>
+            <a href="Cronograma.html"><i class="fa-solid fa-calendar-days"></i> Cronograma</a>
+        </nav>
+
+        <div class="logout">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <span>Cerrar sesión</span>
+</div>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content">
+        <header class="top-bar">
+            <div>
+                <h1>Editar Materia</h1>
+            </div>
+
+            <div class="top-icons">
+                <a href=""> <i class="fa-solid fa-user-circle"></i></a> 
+                <a href=""><i class="fa-solid fa-gear"></i></a>
+            </div>
+        </header>
+
+        <div class="form-card">
+            <form id="materiaForm">
+
+    <label>Nombre</label>
+    <input type="text" id="nombre" required>
+
+    <label>Profesor</label>
+    <input type="text" id="profesor" required>
+
+    <label>Color</label>
+    <div class="color-select">
+        <i class="fa-solid fa-palette"></i>
+        <select id="color">
+            <option value="#800080">Morado</option>
+            <option value="#0000FF">Azul</option>
+            <option value="#008000">Verde</option>
+            <option value="#FF0000">Rojo</option>
+            <option value="#FFFF00">Amarillo</option>
+            <option value="#FFA500">Naranja</option>
+            <option value="#808080">Gris</option>
+            <option value="#8B4513">Cafe</option>
+        </select>
+    </div>
+
+                <div class="buttons">
+                    <button type="button" class="cancelar">Cancelar</button>
+                    <button type="submit" class="guardar">Guardar</button>
+                </div>
+                <div id="successMessage" class="success-message">
+                <p>✅ Materia guardada</p>
+                </div>
+            </form>
+        </div>
+    </main>
+</div>
+
+<script src="Editar_materia.js"></script>
+</body>
+</html>
